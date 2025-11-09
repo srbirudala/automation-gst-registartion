@@ -1,0 +1,9 @@
+.vscode/
+node_modules
+playwright-report/
+/test-results/
+/reports/
+/playwright/.cache/
+package-lock.json
+package-lock.json/
+.env
